@@ -41,6 +41,9 @@ Una vez en ejecución:
 Presiona `Ctrl+C` para detener ambos servidores.
 
 > [!NOTE]
+> El backend solo expone rutas de API — no existe una página en la raíz [http://localhost:5100](http://localhost:5100), así que abrirla directamente mostrará un `404 Not Found`. Esto es normal, no un error. Usa alguno de sus endpoints, por ejemplo [http://localhost:5100/api/dogs](http://localhost:5100/api/dogs) o [http://localhost:5100/api/dogs/1](http://localhost:5100/api/dogs/1). Para navegar el sitio como tal, entra a [http://localhost:4321](http://localhost:4321).
+>
+> [!NOTE]
 > Los scripts crean y activan automáticamente un entorno virtual de Python (`venv/`). Si la activación no ocurre automáticamente (por ejemplo, si PowerShell bloquea `Activate.ps1` por su política de ejecución), actívalo tú mismo antes de instalar/ejecutar:
 >
 > ```powershell
